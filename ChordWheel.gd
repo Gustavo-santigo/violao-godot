@@ -169,7 +169,7 @@ func _draw() -> void:
 		Color(1.0, 0.85, 0.3)
 	)
 
-	var tab_names: Array[String] = ["1","2","3","4"]
+	var tab_names: Array[String] = ["um","dois","tres","quatro"]
 	var tab_text: String = tab_names[guitar.current_tab]
 
 	draw_string(
